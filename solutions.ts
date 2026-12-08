@@ -22,5 +22,17 @@ export function processInput(value: string | number | boolean) {
 export function formatCoordinate(location:readonly[number, number, string]){
 
     const [latitude, longitude, locationName]= location;
-    return `Location: ${locationName} (${latitude},${longitude})`
+    return `Location: ${locationName} (${latitude}, ${longitude})`
+}
+
+export function concatenateArrays <T>(...arrays:T[][]){
+   
+    const result: T[]=[];
+    for (const element of arrays){
+      
+        result.push(...element);
+    }
+
+    return result;
+
 }
