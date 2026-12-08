@@ -26,13 +26,22 @@ export function formatCoordinate(location:readonly[number, number, string]){
 }
 
 export function concatenateArrays <T>(...arrays:T[][]){
-   
     const result: T[]=[];
-    for (const element of arrays){
-      
+    for (const element of arrays){ 
         result.push(...element);
     }
-
     return result;
+}
 
+
+export interface Course{
+    title :string,
+    students :number,
+    isPublished :boolean
+}
+export function getPopularCourses(courses: Course[],minStudents :number){
+
+     return courses.filter(
+        (course)=>course.students>=minStudents && course.isPublished===true
+     )
 }
