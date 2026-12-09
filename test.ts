@@ -25,4 +25,10 @@ const courses : Course[] = [
   { title: "Next.js Pro", students: 85, isPublished: true }
 ];
 
+
 console.log(getPopularCourses(courses, 80));
+
+// [
+//   { title: 'TypeScript Mastery', students: 12, isPublished: true
+//   { title: 'Next.js Pro', students: 85, isPublished: true
+// ]

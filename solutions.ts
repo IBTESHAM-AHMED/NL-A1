@@ -45,3 +45,11 @@ export function getPopularCourses(courses: Course[],minStudents :number){
         (course)=>course.students>=minStudents && course.isPublished===true
      )
 }
+
+
+export function pluckValues<T,K extends keyof T>(items: T[],key:K){
+
+    return items.map((item)=>{
+        return item[key];
+    })
+}
