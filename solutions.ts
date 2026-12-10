@@ -1,10 +1,10 @@
-export function multiplyValue(value: number, multiplier?: number) {
+ function multiplyValue(value: number, multiplier?: number) {
     if (multiplier === undefined)
         return value * 2;
     return value * multiplier;
 };
 
-export function processInput(value: string | number | boolean) {
+ function processInput(value: string | number | boolean) {
     if (typeof value === "string") {
 
         return value.trim().toLowerCase();
@@ -19,13 +19,13 @@ export function processInput(value: string | number | boolean) {
     }
 }
 
-export function formatCoordinate(location:readonly[number, number, string]){
+ function formatCoordinate(location:readonly[number, number, string]){
 
     const [latitude, longitude, locationName]= location;
     return `Location: ${locationName} (${latitude}, ${longitude})`
 }
 
-export function concatenateArrays <T>(...arrays:T[][]){
+ function concatenateArrays <T>(...arrays:T[][]){
     const result: T[]=[];
     for (const element of arrays){ 
         result.push(...element);
@@ -34,12 +34,12 @@ export function concatenateArrays <T>(...arrays:T[][]){
 }
 
 
-export interface Course{
+ interface Course{
     title :string,
     students :number,
     isPublished :boolean
 }
-export function getPopularCourses(courses: Course[],minStudents :number){
+ function getPopularCourses(courses: Course[],minStudents :number){
 
      return courses.filter(
         (course)=>course.students>=minStudents && course.isPublished===true
@@ -47,7 +47,7 @@ export function getPopularCourses(courses: Course[],minStudents :number){
 }
 
 
-export function pluckValues<T,K extends keyof T>(items: T[],key:K){
+ function pluckValues<T,K extends keyof T>(items: T[],key:K){
 
     return items.map((item)=>{
         return item[key];
@@ -68,7 +68,7 @@ class Employee {
     }
 }
 
-export class Manager extends Employee{
+ class Manager extends Employee{
     private department: string;
     constructor(name: string, baseSalary: number, department: string) {
         super (name, baseSalary);
@@ -79,7 +79,7 @@ export class Manager extends Employee{
     }
 }
 
-export async function validateAgeAsync(age: number): Promise<string>{
+ async function validateAgeAsync(age: number): Promise<string>{
 
     return new Promise((resolve, reject)=>{
         if (age >= 18){
