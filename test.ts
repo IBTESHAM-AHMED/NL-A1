@@ -1,4 +1,4 @@
-import { formatCoordinate, multiplyValue, processInput, concatenateArrays, Course, getPopularCourses, pluckValues, Manager } from "./solutions";
+import { formatCoordinate, multiplyValue, processInput, concatenateArrays, Course, getPopularCourses, pluckValues, Manager, validateAgeAsync } from "./solutions";
 
 // console.log(multiplyValue(10)); //20
 // console.log(multiplyValue(10, 5)); //50
@@ -45,6 +45,21 @@ import { formatCoordinate, multiplyValue, processInput, concatenateArrays, Cours
 
 
 
-const manager = new Manager("Alice", 50000, "Engineering");
-console.log(manager.getDetails());
-console.log(manager.getRoleInfo());
+// const manager = new Manager("Alice", 50000, "Engineering");
+// console.log(manager.getDetails());
+// console.log(manager.getRoleInfo());
+
+// // Employee: Alice, Base Salary: 50000
+// // Manager of Engineering: Alice
+async function main() {
+
+  try {
+    console.log(await validateAgeAsync(20));
+    console.log(await validateAgeAsync(15));
+    
+  } catch (error) {
+    console.log((error as Error).message);
+  }
+
+}
+main();
