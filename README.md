@@ -4,7 +4,7 @@
 
 **Email:** promit5334.drmc@gmail.com
 
-This assignment is about practicing the basics of TypeScript, including types, interfaces, generics, classes and async functions. All coding solutions are in `solutions.ts`.
+This assignment is about practicing the basics of TypeScript, including types, interfaces, generics, classes and async functions. All coding solutions are in [solutions.ts](./solutions.ts).
 
 ## Blogs
 
