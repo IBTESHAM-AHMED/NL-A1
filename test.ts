@@ -1,4 +1,4 @@
-import { formatCoordinate, multiplyValue, processInput, concatenateArrays, Course, getPopularCourses, pluckValues } from "./solutions";
+import { formatCoordinate, multiplyValue, processInput, concatenateArrays, Course, getPopularCourses, pluckValues, Manager } from "./solutions";
 
 // console.log(multiplyValue(10)); //20
 // console.log(multiplyValue(10, 5)); //50
@@ -34,11 +34,17 @@ import { formatCoordinate, multiplyValue, processInput, concatenateArrays, Cours
 // ]
 
 
-const users = [
-  { id: 1, name: "Rakib", role: "Admin" },
-  { id: 2, name: "Sadia", role: "Editor" },
-  { id: 3, name: "Tariq", role: "Subscriber" }
-];
+// const users = [
+//   { id: 1, name: "Rakib", role: "Admin" },
+//   { id: 2, name: "Sadia", role: "Editor" },
+//   { id: 3, name: "Tariq", role: "Subscriber" }
+// ];
 
-console.log(pluckValues(users, "name"));
-console.log(pluckValues(users, "id"));
+// console.log(pluckValues(users, "name"));
+// console.log(pluckValues(users, "id"));
+
+
+
+const manager = new Manager("Alice", 50000, "Engineering");
+console.log(manager.getDetails());
+console.log(manager.getRoleInfo());
